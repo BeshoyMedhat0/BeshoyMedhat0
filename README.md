@@ -139,6 +139,17 @@ The dashboard includes three sections: Workforce & Payroll, Performance & Develo
 
 ---
 
+### 📊 Risk & Portfolio Analytics
+
+**Tools:** Power BI
+
+Financial risk analysis project focused on revenue, cash inflows, outstanding balances, portfolio risk, and customer defaults across different branches.
+
+The dashboard includes financial performance monitoring, monthly revenue trends, cash inflow analysis, and risk distribution across branches.
+
+> 🔗 [View Project](YOUR-RISK-GITHUB-LINK)
+
+---
 
 ## 🎓 Learning & Development
 
