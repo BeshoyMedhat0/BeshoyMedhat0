@@ -127,6 +127,18 @@ Retail sales analysis focused on sales, profit, discounts, product performance, 
 
 ---
 
+### 👥 HR Analytics – Employee Performance
+
+**Tools:** Power BI
+
+HR analytics project focused on employee performance, workforce costs, salaries, allowances, turnover rates, training, and employee development.
+
+The dashboard includes three sections: Workforce & Payroll, Performance & Development, and HR Detailed Reporting.
+
+> 🔗 [View Project](https://github.com/BeshoyMedhat0/HR-Analytics-Employee-Performance/tree/main)
+
+---
+
 
 ## 🎓 Learning & Development
 
