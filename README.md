@@ -147,7 +147,7 @@ Financial risk analysis project focused on revenue, cash inflows, outstanding ba
 
 The dashboard includes financial performance monitoring, monthly revenue trends, cash inflow analysis, and risk distribution across branches.
 
-> 🔗 [View Project](YOUR-RISK-GITHUB-LINK)
+> 🔗 [View Project](https://github.com/BeshoyMedhat0/risk-data-analytics)
 
 ---
 
